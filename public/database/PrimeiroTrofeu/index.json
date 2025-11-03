@@ -1,0 +1,42 @@
+{
+  "id": "PrimeiroTrofeu",
+  "thumbnail": "primeirotrofeu.jpeg",
+  "data": {
+    "pt-BR": {
+      "thumbnailAlt": "Primeiro Troféu do Atlético Cajazeirense",
+      "images": [
+        {
+          "url": "primeirotrofeu.jpeg",
+          "alt": "Primeiro Troféu do Atlético Cajazeirense"
+        }
+      ],
+      "name": "Primeiro Troféu do Atlético Cajazeirense",
+      "origin": "Vitória em campeonato amador",
+      "description": "Primeiro Troféu conquistado pelo Atlético Cajazeirense de Desportos no futebol amador."
+    },
+    "en": {
+      "thumbnailAlt": "First Trophy of Atlético Cajazeirense",
+      "images": [
+        {
+          "url": "primeirotrofeu.jpeg",
+          "alt": "First Trophy of Atlético Cajazeirense"
+        }
+      ],
+      "name": "First Trophy of Atlético Cajazeirense",
+      "origin": "Victory in an amateur championship",
+      "description": "The first trophy won by Atlético Cajazeirense de Desportos in amateur football."
+    },
+    "es": {
+      "thumbnailAlt": "Primer Trofeo del Atlético Cajazeirense",
+      "images": [
+        {
+          "url": "primeirotrofeu.jpeg",
+          "alt": "Primer Trofeo del Atlético Cajazeirense"
+        }
+      ],
+      "name": "Primer Trofeo del Atlético Cajazeirense",
+      "origin": "Victoria en un campeonato amateur",
+      "description": "Primer trofeo conquistado por el Atlético Cajazeirense de Desportos en el fútbol amateur."
+    }
+  }
+}

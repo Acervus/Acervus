@@ -1,0 +1,42 @@
+{
+  "id": "CamisaPele",
+  "thumbnail": "camisapele.jpeg",
+  "data": {
+    "pt-BR": {
+      "thumbnailAlt": "Camisa do Pelé",
+      "images": [
+        {
+          "url": "camisapele.jpeg",
+          "alt": "Camisa do Pelé"
+        }
+      ],
+      "name": "Camisa do Pelé",
+      "origin": "Doação do Pelé",
+      "description": "Uma camisa do Pelé autografada."
+    },
+    "en": {
+      "thumbnailAlt": "Pelé's Jersey",
+      "images": [
+        {
+          "url": "camisapele.jpeg",
+          "alt": "Pelé's Jersey"
+        }
+      ],
+      "name": "Pelé's Jersey",
+      "origin": "Donation from Pelé",
+      "description": "An autographed jersey from Pelé."
+    },
+    "es": {
+      "thumbnailAlt": "Camiseta de Pelé",
+      "images": [
+        {
+          "url": "camisapele.jpeg",
+          "alt": "Camiseta de Pelé"
+        }
+      ],
+      "name": "Camiseta de Pelé",
+      "origin": "Donación de Pelé",
+      "description": "Una camiseta autografiada por Pelé."
+    }
+  }
+}

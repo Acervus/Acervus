@@ -1,0 +1,42 @@
+{
+  "id": "Time1964",
+  "thumbnail": "Time1964.jpeg",
+  "data": {
+    "pt-BR": {
+      "thumbnailAlt": "Time do Atlético Clube de 1964",
+      "images": [
+        {
+          "url": "Time1964.jpeg",
+          "alt": "Time do Atlético Clube de 1964"
+        }
+      ],
+      "name": "Time do Atlético Clube de 1964",
+      "origin": "Campeonato de 1964",
+      "description": "Uma foto do Time do Atlético de 1964."
+    },
+    "en": {
+      "thumbnailAlt": "Atlético Club Team of 1964",
+      "images": [
+        {
+          "url": "Time1964.jpeg",
+          "alt": "Atlético Club Team of 1964"
+        }
+      ],
+      "name": "Atlético Club Team of 1964",
+      "origin": "1964 Championship",
+      "description": "A photo of the Atlético team from 1964."
+    },
+    "es": {
+      "thumbnailAlt": "Equipo del Atlético Club de 1964",
+      "images": [
+        {
+          "url": "Time1964.jpeg",
+          "alt": "Equipo del Atlético Club de 1964"
+        }
+      ],
+      "name": "Equipo del Atlético Club de 1964",
+      "origin": "Campeonato de 1964",
+      "description": "Una foto del equipo del Atlético de 1964."
+    }
+  }
+}

@@ -60,6 +60,7 @@
 .title {
   word-wrap: break-word;
   width: 100%;
+  font-size: 1.5rem;
 }
 
 .archiveItem:hover .foregroundContent, .archiveItem:focus .foregroundContent {

@@ -1,0 +1,42 @@
+{
+  "id": "Pitaguares1923",
+  "thumbnail": "Pitaguares1923.jpeg",
+  "data": {
+    "pt-BR": {
+      "thumbnailAlt": "Camisa do Pitaguares",
+      "images": [
+        {
+          "url": "Pitaguares1923.jpeg",
+          "alt": "Camisa do Pitaguares Football Club, 1923"
+        }
+      ],
+      "name": "Camisa do Pitaguares",
+      "origin": "Compra por um colecionador particular",
+      "description": "Camisa do Pitaguares Football Club, 1923."
+    },
+    "en": {
+      "thumbnailAlt": "Pitaguares Jersey",
+      "images": [
+        {
+          "url": "Pitaguares1923.jpeg",
+          "alt": "Pitaguares Football Club Jersey, 1923"
+        }
+      ],
+      "name": "Pitaguares Jersey",
+      "origin": "Purchased by a private collector",
+      "description": "Jersey from Pitaguares Football Club, 1923."
+    },
+    "es": {
+      "thumbnailAlt": "Camiseta de Pitaguares",
+      "images": [
+        {
+          "url": "Pitaguares1923.jpeg",
+          "alt": "Camiseta del Pitaguares Football Club, 1923"
+        }
+      ],
+      "name": "Camiseta de Pitaguares",
+      "origin": "Comprada por un coleccionista particular",
+      "description": "Camiseta del Pitaguares Football Club, 1923."
+    }
+  }
+}

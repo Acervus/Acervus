@@ -1,0 +1,42 @@
+{
+  "id": "CamisaFem",
+  "thumbnail": "CamisaFem.jpeg",
+  "data": {
+    "pt-BR": {
+      "thumbnailAlt": "Camisa da Seleção Feminina de 2016",
+      "images": [
+        {
+          "url": "CamisaFem.jpeg",
+          "alt": "Camisa da Seleção Feminina de 2016"
+        }
+      ],
+      "name": "Camisa da Seleção Feminina de 2016",
+      "origin": "Comprada e autografada por Marta e outras jogadoras",
+      "description": "Camisa da Seleção Brasileira de Futebol Feminino, copa do mundo 2016"
+    },
+    "en": {
+      "thumbnailAlt": "2016 Women's National Team Jersey",
+      "images": [
+        {
+          "url": "CamisaFem.jpeg",
+          "alt": "2016 Women's National Team Jersey"
+        }
+      ],
+      "name": "2016 Women's National Team Jersey",
+      "origin": "Purchased and signed by Marta and other players",
+      "description": "Jersey of the Brazil Women's National Football Team, 2016 World Cup"
+    },
+    "es": {
+      "thumbnailAlt": "Camiseta de la Selección Femenina de 2016",
+      "images": [
+        {
+          "url": "CamisaFem.jpeg",
+          "alt": "Camiseta de la Selección Femenina de 2016"
+        }
+      ],
+      "name": "Camiseta de la Selección Femenina de 2016",
+      "origin": "Comprada y autografiada por Marta y otras jugadoras",
+      "description": "Camiseta de la Selección Brasileña de Fútbol Femenino, Copa del Mundo 2016"
+    }
+  }
+}
